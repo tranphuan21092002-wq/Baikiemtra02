@@ -1,0 +1,10 @@
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\bin\Debug\Bai1_QuanLyThietBiDienTu.exe.config
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\bin\Debug\Bai1_QuanLyThietBiDienTu.exe
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\bin\Debug\Bai1_QuanLyThietBiDienTu.pdb
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.csproj.AssemblyReference.cache
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.frmDeviceManager.resources
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.Properties.Resources.resources
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.csproj.GenerateResource.cache
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.csproj.CoreCompileInputs.cache
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.exe
+E:\Bai1_QuanLyThietBiDienTu\Bai1_QuanLyThietBiDienTu\obj\Debug\Bai1_QuanLyThietBiDienTu.pdb
