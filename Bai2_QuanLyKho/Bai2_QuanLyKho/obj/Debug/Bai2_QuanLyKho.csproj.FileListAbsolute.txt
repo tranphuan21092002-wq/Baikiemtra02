@@ -1,0 +1,10 @@
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\bin\Debug\Bai2_QuanLyKho.exe.config
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\bin\Debug\Bai2_QuanLyKho.exe
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\bin\Debug\Bai2_QuanLyKho.pdb
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.csproj.AssemblyReference.cache
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.frmInventoryManager.resources
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.Properties.Resources.resources
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.csproj.GenerateResource.cache
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.csproj.CoreCompileInputs.cache
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.exe
+E:\Bai2_QuanLyKho\Bai2_QuanLyKho\obj\Debug\Bai2_QuanLyKho.pdb
