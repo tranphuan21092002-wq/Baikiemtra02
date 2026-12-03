@@ -1,0 +1,6 @@
+C:\Users\ADMIN-PC\Downloads\Bai3_QuanLySieuThi\Bai3_QuanLySieuThi\bin\Debug\Bai3_QuanLySieuThi.exe
+C:\Users\ADMIN-PC\Downloads\Bai3_QuanLySieuThi\Bai3_QuanLySieuThi\bin\Debug\Bai3_QuanLySieuThi.pdb
+C:\Users\ADMIN-PC\Downloads\Bai3_QuanLySieuThi\Bai3_QuanLySieuThi\obj\Debug\Bai3_QuanLySieuThi.csproj.AssemblyReference.cache
+C:\Users\ADMIN-PC\Downloads\Bai3_QuanLySieuThi\Bai3_QuanLySieuThi\obj\Debug\Bai3_QuanLySieuThi.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN-PC\Downloads\Bai3_QuanLySieuThi\Bai3_QuanLySieuThi\obj\Debug\Bai3_QuanLySieuThi.exe
+C:\Users\ADMIN-PC\Downloads\Bai3_QuanLySieuThi\Bai3_QuanLySieuThi\obj\Debug\Bai3_QuanLySieuThi.pdb
